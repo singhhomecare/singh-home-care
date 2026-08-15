@@ -382,6 +382,10 @@ nav{
 
 .hero h1{
     font-size:34px;
+    background-image: url("images/home.jpg");
+background-size: cover;
+background-position: center;
+background-repeat: no-repeat;
 }
 
 .hero p{
